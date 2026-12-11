@@ -6,7 +6,7 @@ language, the modelling patterns that work well, and the mistakes to avoid.
 ## The shape of a spec
 
 ```yaml
-spec: 2                          # format version; always 2
+spec: 1                          # format version; always 1
 name: expense-approval           # used in messages and generated file names
 description: optional free text
 
@@ -203,7 +203,7 @@ Errors name a rule id in brackets, for example
 | Rule | Meaning |
 |---|---|
 | `schema` | the YAML has the wrong shape: an unknown key, a missing `when`, invalid YAML |
-| `spec-version` | `spec:` is missing or not `2` |
+| `spec-version` | `spec:` is missing or not `1` |
 | `name-collision` | two enums, members, fields or parameters share a name |
 | `expr-syntax` | an expression does not parse |
 | `type-int-range` | `min <= initial <= max` is violated, or the bounds do not fit in 64 bits |
